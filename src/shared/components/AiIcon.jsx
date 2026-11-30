@@ -1,0 +1,6 @@
+import { Icon } from './Icon.jsx';
+import React from 'react';
+
+const AiIcon = (props) => <Icon {...props} alt="AI Symptom Check Icon" base64_svg="PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiA4VjZoMmMxLjEgMCAyLS45IDItMlYyYzAtMS4xLS45LTItMi0ySDhjLTEuMSAwLTItLjktMi0ydjJjMC AxLjEuOSAyIDIgMmgzbS00IDJoNG01IDJoMi41YzEuNCAwIDIuNSAxLjEgMi41IDIuNVMxOS45IDE3IDE4LjUgMTdINW0xNCAwaDJtLTIgMmgtMiIvPjxwYXRoIGQ9Ik0xMiAxM2gtMnYtMmgyIi8+PHBhdGggZD0iTTcgOGgyTTcgMTFoMiIvPjxwYXRoIGQ9Ik0xNiA4aC0yIi8+PHBhdGggZD0iTTE2IDExaC0yIi8+PC9zdmc+" />;
+
+export { AiIcon };

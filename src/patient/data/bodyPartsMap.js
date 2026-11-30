@@ -1,0 +1,7 @@
+const bodyPartsMap = {
+  en: { "stomach": "Gastroenterologist", "abdomen": "Gastroenterologist", "belly": "Gastroenterologist", "head": "Neurologist", "brain": "Neurologist", "chest": "Pulmonologist", "lungs": "Pulmonologist", "skin": "Dermatologist", "rash": "Dermatologist", "leg": "Orthopedic Specialist", "knee": "Orthopedic Specialist", "joint": "Orthopedic Specialist", "heart": "Cardiologist", "ear": "ENT Specialist", "nose": "ENT Specialist", "throat": "ENT Specialist", "eye": "Ophthalmologist", "vision": "Ophthalmologist" },
+  hi: { "पेट": "Gastroenterologist", "सिर": "Neurologist", "मस्तिष्क": "Neurologist", "छाती": "Pulmonologist", "फेफड़े": "Pulmonologist", "त्वचा": "Dermatologist", "चकत्ते": "Dermatologist", "पैर": "Orthopedic Specialist", "घुटना": "Orthopedic Specialist", "जोड़": "Orthopedic Specialist", "दिल": "Cardiologist", "हृदय": "Cardiologist", "कान": "ENT Specialist", "नाक": "ENT Specialist", "गला": "ENT Specialist", "आंख": "Ophthalmologist", "दृष्टि": "Ophthalmologist" },
+  pa: { "ਪੇਟ": "Gastroenterologist", "ਸਿਰ": "Neurologist", "ਦਿਮਾਗ": "Neurologist", "ਛਾਤੀ": "Pulmonologist", "ਫੇਫੜੇ": "Pulmonologist", "ਚਮੜੀ": "Dermatologist", "ਧੱਫੜ": "Dermatologist", "ਲੱਤ": "Orthopedic Specialist", "ਗੋਡਾ": "Orthopedic Specialist", "ਜੋੜ": "Orthopedic Specialist", "ਦਿਲ": "Cardiologist", "ਕੰਨ": "ENT Specialist", "ਨੱਕ": "ENT Specialist", "ਗਲਾ": "ENT Specialist", "ਅੱਖ": "Ophthalmologist", "ਨਜ਼ਰ": "Ophthalmologist" }
+};
+
+export { bodyPartsMap };
